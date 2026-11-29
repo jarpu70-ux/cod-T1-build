@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cod_primary">#35414A</color>
+    <color name="cod_primary_dark">#1D252B</color>
+    <color name="cod_accent">#7B2732</color>
+    <color name="cod_background">#ECEFF1</color>
+    <color name="cod_text">#242A2E</color>
+    <color name="cod_cream">#F4E8D2</color>
+</resources>

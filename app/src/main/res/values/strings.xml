@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">COD</string>
+    <string name="automation_description">ESPERA 15 SEGUNDOS Y ABRE LA PLANTILLA BLANCA DE NIMBOT. NO REALIZA NINGUNA OTRA ACCIÓN.</string>
+</resources>
